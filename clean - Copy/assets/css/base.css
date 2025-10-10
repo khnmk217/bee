@@ -1,0 +1,41 @@
+:root { 
+  --bg: linear-gradient(135deg, #667eea 0%, #764ba2 100%); 
+  --sidebar: #1a1f3a; 
+  --primary: #4f46e5; 
+  --danger: #ef4444; 
+  --success: #10b981;
+  --warning: #f59e0b;
+  --radius: 12px; 
+  --border: #e5e7eb; 
+  --text: #1f2937; 
+  --muted: #6b7280; 
+  --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --card-bg: #ffffff;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, system-ui, sans-serif; 
+  font-size: 16px; /* Increased base font size */
+}
+* { 
+  box-sizing: border-box; 
+}
+body { 
+  margin: 0; 
+  background: var(--bg); 
+  color: var(--text); 
+  line-height: 1.6;
+  font-size: 15px; /* Increased body font size */
+}
+button { 
+  font-family: inherit; 
+  cursor: pointer; 
+  font-size: 14px; /* Increased button font size */
+  font-weight: 500;
+}
+a { 
+  color: var(--primary); 
+  text-decoration: none; 
+}
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+  margin-top: 0;
+  color: var(--text);
+}
